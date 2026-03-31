@@ -1,0 +1,11 @@
+name: BlockLogger
+version: 1.0.0
+main: BlockLogger\Main
+api: 5.0.0
+author: Dvyskz (@Dvyskz)
+description: Logs block place, break and interactions.
+
+permissions:
+  blocklogger.use:
+    description: Allows using /blocklog
+    default: op
